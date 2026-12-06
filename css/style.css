@@ -435,3 +435,30 @@ nav a {
     transition: none !important;
   }
 }
+:root {
+  --card-bg: rgb(37 46 41 / 90%);
+}
+
+.card {
+  backdrop-filter: blur(0.5rem);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --card-bg: rgb(249 249 249 / 90%);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .card {
+    background-color: var(--surface);
+    backdrop-filter: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .card {
+    background-color: var(--surface);
+    backdrop-filter: none;
+  }
+}
