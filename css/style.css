@@ -1,3 +1,134 @@
+:root {
+  color-scheme: light;
+  --bg: #f1f5f9;
+  --surface: #ffffff;
+  --text: #172033;
+  --link: #174b9c;
+  --border: #64748b;
+  --focus: #174b9c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: var(--bg);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.site-header,
+main,
+footer {
+  max-width: 75rem;
+  margin-inline: auto;
+  padding: 1rem;
+}
+
+.site-header,
+footer {
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+.card {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--surface);
+}
+
+caption {
+  padding: 0.75rem;
+  font-weight: bold;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  width: fit-content;
+  max-width: calc(100% - 1rem);
+  padding: 0.75rem;
+  transform: translateY(calc(-100% - 1rem));
+  background-color: var(--surface);
+  color: var(--link);
+  border: 2px solid var(--border);
+  z-index: 100;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+
 @media (min-width: 40em) {
   /* TODO */
 }
@@ -9,6 +140,8 @@
 @media (min-width: 80em) {
   /* TODO */
 }
+
+/* Uživatelské preference */
 
 @media (prefers-color-scheme: dark) {
   :root {
