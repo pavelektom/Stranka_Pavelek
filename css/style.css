@@ -401,3 +401,37 @@ address {
     --hover-text: #000000;
   }
 }
+html {
+  scroll-behavior: smooth;
+}
+
+.card {
+  animation: objeveni-karty 300ms ease-out;
+}
+
+nav a {
+  transition: background-color 200ms, color 200ms;
+}
+
+@keyframes objeveni-karty {
+  from {
+    transform: translateY(0.5rem);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
