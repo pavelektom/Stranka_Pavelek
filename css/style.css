@@ -462,3 +462,50 @@ nav a {
     backdrop-filter: none;
   }
 }
+@media (forced-colors: active) {
+  :root {
+    --bg: Canvas;
+    --surface: Canvas;
+    --card-bg: Canvas;
+    --nav-bg: Canvas;
+    --text: CanvasText;
+    --link: LinkText;
+    --heading: CanvasText;
+    --border: CanvasText;
+    --focus: Highlight;
+    --header-bg: Canvas;
+    --header-end: Canvas;
+    --header-text: CanvasText;
+    --hover-bg: Highlight;
+    --hover-text: HighlightText;
+  }
+
+  .site-header,
+  main,
+  footer,
+  nav,
+  nav a,
+  .card,
+  table,
+  .skip-link {
+    background-image: none;
+    box-shadow: none;
+  }
+
+  .card {
+    background-color: Canvas;
+    backdrop-filter: none;
+  }
+
+  nav a,
+  .card,
+  th,
+  td {
+    border: 2px solid CanvasText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
+}
