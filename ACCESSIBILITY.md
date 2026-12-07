@@ -14,7 +14,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 ## Nalezené problémy a jejich opravy
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
-| --- | --- | --- | --- |
+| U  obrázků bylo napsané „Screenshot“, když to doopravdy je ai slop fotka | Kontrola obrázků a HTML. `d1c76fb` – opravené popisy obrázků. | 1.1.1 |
 | Například: odkaz „Více“ bez popisu | WAVE | `a1b2c3d` | 2.4.4 |
 
 ## Test media rules
