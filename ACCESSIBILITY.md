@@ -7,10 +7,12 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse (Accessibility) | TODO | TODO |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
-| Test klávesnicí | TODO | TODO |
-
+| Lighthouse (Accessibility) | 100/100 | TODO |
+| WAVE (Errors a Contrast Errors) | 0 Errors, 0 Contrast Errors, 0 Alerts | TODO |
+| Test klávesnicí | Skip link funguje, fokus je vidět, Tab a Shift+Tab fungují bez problému. | TODO |
+  - Zvětšení na 200 % a 400 %: obsah zůstal dokonale čitelný.
+  - Předčítání Windows: vyzkoušeno čtení úvodu a tabulky dovedností.
+  - Rozestupy textu: při řádkování 1,5, mezerách mezi písmeny 0,12em, mezi slovy 0,16em a za odstavci 2em se nic nepřekrývaalo.
 ## Nalezené problémy a jejich opravy
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
@@ -21,11 +23,11 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nastavení | Co jsem při emulaci viděl | V pořádku |
 | --- | --- | --- |
-| prefers-color-scheme: dark | TODO | TODO |
-| prefers-contrast: more | TODO | TODO |
-| prefers-reduced-motion: reduce | TODO | TODO |
-| prefers-reduced-transparency: reduce | TODO | TODO |
-| forced-colors: active | TODO | TODO |
+| prefers-color-scheme: dark | Stránka se přepnula do tmavého režimu. | Ano |
+| prefers-contrast: more | Změnily se barvy, zesílily rámečky a zmizel přechod v hlavičce. | Ano |
+| prefers-reduced-motion: reduce | Vypnuly se animace, přechody a plynulé posouvání. | Ano |
+| prefers-reduced-transparency: reduce | Karty mají neprůhledné pozadí. | Ano |
+| forced-colors: active | Použijí se systémové barvy. Rámečky karet, navigace a tabulky i zvýraznění odkazu | Ano |
 
 ## Kritéria WCAG 2.2 úrovně A a AA
 
