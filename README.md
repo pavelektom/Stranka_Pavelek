@@ -2,6 +2,10 @@
 
 Tato stránka představuje moje projekty, dovednosti a kontakt.&#x20;
 
+## Zveřejněná stránka
+
+[Otevřít osobní stránku](https://pavelektom.github.io/Stranka_Pavelek/)
+
 ## Media rules
 
 | Nastavení                    | Co se mění a proč                                                                                                              |
